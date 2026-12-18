@@ -1,4 +1,4 @@
-apiVersion: wheels/v1alpha1
+apiVersion: wheels/draft
 kind: VM
 metadata: {name: ubuntu-26.04}
 spec:
