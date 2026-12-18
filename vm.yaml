@@ -7,4 +7,5 @@ spec:
     # A release with a date, so that the file behind the address never changes.
     url: https://cloud-images.ubuntu.com/releases/resolute/release-20261129/ubuntu-26.04-server-cloudimg-amd64.img
     sha256: "28e6cfe70a195c262710462f8047639f7948b48adcb4a3f1417fe1a53850ab6d"
+  build: {tool: script, file: ./setup.sh}
   size: 10Gi
