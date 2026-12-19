@@ -4,8 +4,11 @@ The official image of [wheels](https://github.com/wheels-labs/wheels) that other
 Ubuntu's official cloud image, with `qemu-guest-agent`. Both are pinned, the packages by a moment
 of [Ubuntu's snapshots](https://snapshot.ubuntu.com).
 
+Starting from `v0.1.1`, it is prebuilt and downloaded automatically from `ghcr.io/wheels-labs/vm-ubuntu-26.04`
+when a spot or another image needs it, without logging in. To build it yourself instead:
+
 ```bash
-wheels vm build ubuntu-26.04@v0.1.0
+wheels vm build ubuntu-26.04@v0.1.1
 ```
 
-To build an image of your own on it, write `from: {vm: ubuntu-26.04@v0.1.0}` in its `vm.yaml`.
+To build an image of your own on it, write `from: {vm: ubuntu-26.04@v0.1.1}` in its `vm.yaml`.
