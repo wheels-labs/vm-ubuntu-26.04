@@ -8,7 +8,7 @@ Starting from `v0.1.1`, it is prebuilt and downloaded automatically from `ghcr.i
 when a spot or another image needs it, without logging in. To build it yourself instead:
 
 ```bash
-wheels vm build wheels-labs/ubuntu-26.04:v0.1.2
+wheels vm build wheels-labs/ubuntu-26.04:v0.1.3
 ```
 
-To build an image of your own on it, write `from: {vm: wheels-labs/ubuntu-26.04:v0.1.2}` in its `vm.yaml`.
+To build an image of your own on it, write `from: {vm: wheels-labs/ubuntu-26.04:v0.1.3}` in its `vm.yaml`.
